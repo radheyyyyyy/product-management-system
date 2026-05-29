@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ProductManagement
+    jwt:
+      secret:
+        key: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+        expiry: 86400000
+  datasource:
+    username: admin
+    password: admin
+    url: jdbc:postgresql://localhost:5432/users
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
